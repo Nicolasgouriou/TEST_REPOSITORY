@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xmi:XMI xmi:version="2.0" xmlns:xmi="http://www.omg.org/XMI" xmlns:talendfile="platform:/resource/org.talend.model/model/TalendFile.xsd">
+  <talendfile:ContextType xmi:id="_R1nnYOgJEfGqfIhajXW6Yg" confirmationNeeded="false" hide="false" name="Dev">
+    <contextParameter xmi:id="_R1nnYegJEfGqfIhajXW6Yg" comment="" name="cnx_snowflake_userId" prompt="cnx_snowflake_userId?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value="NGOURIOU2"/>
+    <contextParameter xmi:id="_R1nnYugJEfGqfIhajXW6Yg" comment="" name="cnx_snowflake_account" prompt="cnx_snowflake_account?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value="WWVJGNI-RD07786"/>
+    <contextParameter xmi:id="_R1nnZOgJEfGqfIhajXW6Yg" comment="" name="cnx_snowflake_database" prompt="cnx_snowflake_database?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value="TALEND_TRAINING"/>
+    <contextParameter xmi:id="_R1nnZegJEfGqfIhajXW6Yg" comment="" name="cnx_snowflake_dbSchema" prompt="cnx_snowflake_dbSchema?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value="PUBLIC"/>
+    <contextParameter xmi:id="_R1nnZ-gJEfGqfIhajXW6Yg" comment="" name="cnx_snowflake_warehouse" prompt="cnx_snowflake_warehouse?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value=""/>
+    <contextParameter xmi:id="_R1nnaugJEfGqfIhajXW6Yg" comment="" name="cnx_snowflake_password" prompt="cnx_snowflake_password?" promptNeeded="false" repositoryContextId="built-in" type="id_Password" value="enc:system.encryption.key.v1:onnIfl2+9DBMoVb3WaVoon1WdAvRBvfYe9Maqqxfg7nnHLNxHaqjoiH/YQ=="/>
+  </talendfile:ContextType>
+  <talendfile:ContextType xmi:id="_R1nnbOgJEfGqfIhajXW6Yg" confirmationNeeded="false" hide="false" name="Default">
+    <contextParameter xmi:id="_R1nnbegJEfGqfIhajXW6Yg" comment="" name="cnx_snowflake_userId" prompt="cnx_snowflake_userId?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value="NGOURIOU2"/>
+    <contextParameter xmi:id="_R1nnbugJEfGqfIhajXW6Yg" comment="" name="cnx_snowflake_account" prompt="cnx_snowflake_account?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value="WWVJGNI-RD07786"/>
+    <contextParameter xmi:id="_R1nncOgJEfGqfIhajXW6Yg" comment="" name="cnx_snowflake_database" prompt="cnx_snowflake_database?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value="TALEND_TRAINING"/>
+    <contextParameter xmi:id="_R1nncegJEfGqfIhajXW6Yg" comment="" name="cnx_snowflake_dbSchema" prompt="cnx_snowflake_dbSchema?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value="PUBLIC"/>
+    <contextParameter xmi:id="_R1nnc-gJEfGqfIhajXW6Yg" comment="" name="cnx_snowflake_warehouse" prompt="cnx_snowflake_warehouse?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value=""/>
+    <contextParameter xmi:id="_R1nndugJEfGqfIhajXW6Yg" comment="" name="cnx_snowflake_password" prompt="cnx_snowflake_password?" promptNeeded="false" repositoryContextId="built-in" type="id_Password" value="enc:system.encryption.key.v1:mCOmqOP7TMV+tE5T1Vbd23PDfVyjrOO4SjV8ZbtkJ3r6C2444VHhAy7azQ=="/>
+  </talendfile:ContextType>
+</xmi:XMI>

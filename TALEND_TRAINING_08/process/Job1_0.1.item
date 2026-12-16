@@ -1,6 +1,29 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <talendfile:ProcessType xmi:version="2.0" xmlns:xmi="http://www.omg.org/XMI" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:TalendMapper="http://www.talend.org/mapper" xmlns:talendfile="platform:/resource/org.talend.model/model/TalendFile.xsd" defaultContext="Default" jobType="Standard">
-  <context confirmationNeeded="false" hide="false" name="Default"/>
+  <context confirmationNeeded="false" hide="false" name="Default">
+    <contextParameter comment="" name="cnx_snowflake_userId" prompt="cnx_snowflake_userId?" promptNeeded="false" repositoryContextId="_R0-HIOgJEfGqfIhajXW6Yg" type="id_String" value="NGOURIOU2" internalId="_pTs40OjBEfGqfIhajXW6Yg"/>
+    <contextParameter comment="" name="cnx_snowflake_account" prompt="cnx_snowflake_account?" promptNeeded="false" repositoryContextId="_R0-HIOgJEfGqfIhajXW6Yg" type="id_String" value="WWVJGNI-RD07786" internalId="_pTs40ejBEfGqfIhajXW6Yg"/>
+    <contextParameter comment="" name="cnx_snowflake_loginTimeout" prompt="cnx_snowflake_loginTimeout?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value="15" internalId="_pTs40ujBEfGqfIhajXW6Yg"/>
+    <contextParameter comment="" name="cnx_snowflake_database" prompt="cnx_snowflake_database?" promptNeeded="false" repositoryContextId="_R0-HIOgJEfGqfIhajXW6Yg" type="id_String" value="TALEND_TRAINING" internalId="_pTs40-jBEfGqfIhajXW6Yg"/>
+    <contextParameter comment="" name="cnx_snowflake_dbSchema" prompt="cnx_snowflake_dbSchema?" promptNeeded="false" repositoryContextId="_R0-HIOgJEfGqfIhajXW6Yg" type="id_String" value="PUBLIC" internalId="_pTs41OjBEfGqfIhajXW6Yg"/>
+    <contextParameter comment="" name="cnx_snowflake_jdbcUrlSuffix" prompt="cnx_snowflake_jdbcUrlSuffix?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value=".snowflakecomputing.com" internalId="_pTs41ejBEfGqfIhajXW6Yg"/>
+    <contextParameter comment="" name="cnx_snowflake_warehouse" prompt="cnx_snowflake_warehouse?" promptNeeded="false" repositoryContextId="_R0-HIOgJEfGqfIhajXW6Yg" type="id_String" value="" internalId="_pTs41ujBEfGqfIhajXW6Yg"/>
+    <contextParameter comment="" name="cnx_snowflake_jdbcParameters" prompt="cnx_snowflake_jdbcParameters?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value="" internalId="_pTs41-jBEfGqfIhajXW6Yg"/>
+    <contextParameter comment="" name="cnx_snowflake_role" prompt="cnx_snowflake_role?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value="" internalId="_pTs42OjBEfGqfIhajXW6Yg"/>
+    <contextParameter comment="" name="cnx_snowflake_password" prompt="cnx_snowflake_password?" promptNeeded="false" repositoryContextId="_R0-HIOgJEfGqfIhajXW6Yg" type="id_Password" value="enc:system.encryption.key.v1:pv38sc4y1eWM9gIooXbWyS+YG/J2OtUQNIvfhMvNvemaqLi/ACN9bQPCkw==" internalId="_pTs42ejBEfGqfIhajXW6Yg"/>
+  </context>
+  <context confirmationNeeded="false" hide="false" name="Dev">
+    <contextParameter comment="" name="cnx_snowflake_userId" prompt="cnx_snowflake_userId?" promptNeeded="false" repositoryContextId="_R0-HIOgJEfGqfIhajXW6Yg" type="id_String" value="NGOURIOU2" internalId="_pTs42ujBEfGqfIhajXW6Yg"/>
+    <contextParameter comment="" name="cnx_snowflake_account" prompt="cnx_snowflake_account?" promptNeeded="false" repositoryContextId="_R0-HIOgJEfGqfIhajXW6Yg" type="id_String" value="WWVJGNI-RD07786" internalId="_pTs42-jBEfGqfIhajXW6Yg"/>
+    <contextParameter comment="" name="cnx_snowflake_loginTimeout" prompt="cnx_snowflake_loginTimeout?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value="15" internalId="_pTs43OjBEfGqfIhajXW6Yg"/>
+    <contextParameter comment="" name="cnx_snowflake_database" prompt="cnx_snowflake_database?" promptNeeded="false" repositoryContextId="_R0-HIOgJEfGqfIhajXW6Yg" type="id_String" value="TALEND_TRAINING" internalId="_pTs43ejBEfGqfIhajXW6Yg"/>
+    <contextParameter comment="" name="cnx_snowflake_dbSchema" prompt="cnx_snowflake_dbSchema?" promptNeeded="false" repositoryContextId="_R0-HIOgJEfGqfIhajXW6Yg" type="id_String" value="PUBLIC" internalId="_pTs43ujBEfGqfIhajXW6Yg"/>
+    <contextParameter comment="" name="cnx_snowflake_jdbcUrlSuffix" prompt="cnx_snowflake_jdbcUrlSuffix?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value=".snowflakecomputing.com" internalId="_pTs43-jBEfGqfIhajXW6Yg"/>
+    <contextParameter comment="" name="cnx_snowflake_warehouse" prompt="cnx_snowflake_warehouse?" promptNeeded="false" repositoryContextId="_R0-HIOgJEfGqfIhajXW6Yg" type="id_String" value="" internalId="_pTs44OjBEfGqfIhajXW6Yg"/>
+    <contextParameter comment="" name="cnx_snowflake_jdbcParameters" prompt="cnx_snowflake_jdbcParameters?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value="" internalId="_pTs44ejBEfGqfIhajXW6Yg"/>
+    <contextParameter comment="" name="cnx_snowflake_role" prompt="cnx_snowflake_role?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value="" internalId="_pTs44ujBEfGqfIhajXW6Yg"/>
+    <contextParameter comment="" name="cnx_snowflake_password" prompt="cnx_snowflake_password?" promptNeeded="false" repositoryContextId="_R0-HIOgJEfGqfIhajXW6Yg" type="id_Password" value="enc:system.encryption.key.v1:h2ICqYjJWt+zyY6b9xdL1rMT/dUq8tRRpCA8hJfSGCoEC6LbqvUpPYus8A==" internalId="_pTs44-jBEfGqfIhajXW6Yg"/>
+  </context>
   <parameters>
     <elementParameter field="CLOSED_LIST" name="LOG4J_RUN_LEVEL" value="Info" show="false"/>
     <elementParameter field="TEXT" name="SCREEN_OFFSET_X" value="0" show="false"/>
@@ -99,34 +122,6 @@
     <elementParameter field="TEXT" name="FOOTER_CODE" value="" show="false"/>
     <elementParameter field="TEXT" name="FOOTER_IMPORT" value="" show="false"/>
   </parameters>
-  <node componentName="tLogRow" componentVersion="0.101" offsetLabelX="0" offsetLabelY="0" posX="400" posY="120">
-    <elementParameter field="TEXT" name="UNIQUE_NAME" value="tLogRow_1" show="false"/>
-    <elementParameter field="TEXT" name="COMPONENT_NAME" value="tLogRow" show="false"/>
-    <elementParameter field="TEXT" name="VERSION" value="0.101 (ALPHA)" show="false"/>
-    <elementParameter field="TEXT" name="FAMILY" value="Logs_Errors" show="false"/>
-    <elementParameter field="CHECK" name="STARTABLE" value="false" show="false"/>
-    <elementParameter field="CHECK" name="SUBTREE_START" value="true" show="false"/>
-    <elementParameter field="CHECK" name="END_OF_FLOW" value="true" show="false"/>
-    <elementParameter field="TEXT" name="HELP" value="org.talend.help.tLogRow" show="false"/>
-    <elementParameter field="DIRECTORY" name="IREPORT_PATH" value="" show="false"/>
-    <elementParameter field="DIRECTORY" name="JAVA_LIBRARY_PATH" value="C:\Talend_studio\Talend-Studio-20250226_1030-V8.0.1\configuration\lib\java" show="false"/>
-    <elementParameter field="RADIO" name="BASIC_MODE" value="true"/>
-    <elementParameter field="RADIO" name="TABLE_PRINT" value="false"/>
-    <elementParameter field="RADIO" name="VERTICAL" value="false"/>
-    <elementParameter field="RADIO" name="PRINT_UNIQUE" value="true" show="false"/>
-    <elementParameter field="RADIO" name="PRINT_LABEL" value="false" show="false"/>
-    <elementParameter field="RADIO" name="PRINT_UNIQUE_LABEL" value="false" show="false"/>
-    <elementParameter field="TEXT" name="FIELDSEPARATOR" value="&quot;|&quot;"/>
-    <elementParameter field="CHECK" name="PRINT_HEADER" value="false"/>
-    <elementParameter field="CHECK" name="PRINT_UNIQUE_NAME" value="false"/>
-    <elementParameter field="CHECK" name="PRINT_COLNAMES" value="false"/>
-    <elementParameter field="CHECK" name="USE_FIXED_LENGTH" value="false"/>
-    <elementParameter field="TABLE" name="LENGTHS" show="false"/>
-    <elementParameter field="CHECK" name="PRINT_CONTENT_WITH_LOG4J" value="true"/>
-    <elementParameter field="TEXT" name="SCHEMA_OPT_NUM" value="100" show="false"/>
-    <elementParameter field="TEXT" name="CONNECTION_FORMAT" value="row"/>
-    <metadata connector="FLOW" name="tLogRow_1"/>
-  </node>
   <node componentName="tMap" componentVersion="2.1" offsetLabelX="0" offsetLabelY="0" posX="640" posY="120">
     <elementParameter field="TEXT" name="UNIQUE_NAME" value="tMap_1" show="false"/>
     <elementParameter field="TEXT" name="COMPONENT_NAME" value="tMap" show="false"/>
@@ -163,37 +158,36 @@
     <elementParameter field="TEXT" name="FAMILY" value="Snowflake" show="false"/>
     <elementParameter field="CHECK" name="STARTABLE" value="false" show="false"/>
     <elementParameter field="CHECK" name="SUBTREE_START" value="true" show="false"/>
-    <elementParameter field="CHECK" name="END_OF_FLOW" value="true" show="false"/>
+    <elementParameter field="CHECK" name="END_OF_FLOW" value="false" show="false"/>
     <elementParameter field="TEXT" name="HELP" value="HELP" show="false"/>
     <elementParameter field="DIRECTORY" name="IREPORT_PATH" value="" show="false"/>
-    <elementParameter field="TECHNICAL" name="PROPERTY:PROPERTY_TYPE" value="REPOSITORY"/>
-    <elementParameter field="TECHNICAL" name="PROPERTY:REPOSITORY_PROPERTY_TYPE" value="_MYB5MOdMEfGqfIhajXW6Yg"/>
     <elementParameter field="QUERYSTORE_TYPE" name="QUERYSTORE" value="" show="false"/>
     <elementParameter field="TECHNICAL" name="QUERYSTORE:REPOSITORY_QUERYSTORE_TYPE" value="" show="false"/>
     <elementParameter field="TECHNICAL" name="QUERYSTORE:QUERYSTORE_TYPE" value="BUILT_IN"/>
     <elementParameter field="TEXT" name="LABEL" value="cnx_snowflake"/>
-    <elementParameter field="TEXT" name="configuration.dataSet.dataStore.account" value="&quot;WWVJGNI-RD07786&quot;"/>
+    <elementParameter field="TEXT" name="configuration.dataSet.dataStore.account" value="context.cnx_snowflake_account"/>
     <elementParameter field="CLOSED_LIST" name="configuration.dataSet.dataStore.snowflakeAuth.authenticationType" value="BASIC"/>
-    <elementParameter field="TEXT" name="configuration.dataSet.dataStore.snowflakeAuth.userId" value="&quot;NGOURIOU2&quot;"/>
-    <elementParameter field="PASSWORD" name="configuration.dataSet.dataStore.snowflakeAuth.password" value="enc:system.encryption.key.v1:dAk/K7V1jzoBeN8lQPL7EnYsovgbEq8hrJfKf2vjfwYVJAi4vRaphcFlrlhy"/>
+    <elementParameter field="TEXT" name="configuration.dataSet.dataStore.snowflakeAuth.userId" value="context.cnx_snowflake_userId"/>
+    <elementParameter field="PASSWORD" name="configuration.dataSet.dataStore.snowflakeAuth.password" value="context.cnx_snowflake_password"/>
     <elementParameter field="TEXT" name="configuration.dataSet.dataStore.snowflakeAuth.keyAlias" value="&quot;&quot;" show="false"/>
     <elementParameter field="TEXT" name="configuration.dataSet.dataStore.snowflakeAuth.oauthTokenEndpoint" value="&quot;&quot;" show="false"/>
     <elementParameter field="TEXT" name="configuration.dataSet.dataStore.snowflakeAuth.clientId" value="&quot;&quot;" show="false"/>
     <elementParameter field="CLOSED_LIST" name="configuration.dataSet.dataStore.snowflakeAuth.grantType" value="CLIENT_CREDENTIALS" show="false"/>
     <elementParameter field="TEXT" name="configuration.dataSet.dataStore.snowflakeAuth.oauthUsername" value="&quot;&quot;" show="false"/>
     <elementParameter field="TEXT" name="configuration.dataSet.dataStore.snowflakeAuth.scope" value="&quot;&quot;" show="false"/>
-    <elementParameter field="TEXT" name="configuration.dataSet.dataStore.warehouse" value="&quot;&quot;"/>
-    <elementParameter field="TEXT" name="configuration.dataSet.dataStore.dbSchema" value="&quot;sql_training&quot;"/>
-    <elementParameter field="TEXT" name="configuration.dataSet.dataStore.database" value="&quot;talend_training&quot;"/>
+    <elementParameter field="TEXT" name="configuration.dataSet.dataStore.warehouse" value="context.cnx_snowflake_warehouse"/>
+    <elementParameter field="TEXT" name="configuration.dataSet.dataStore.dbSchema" value="context.cnx_snowflake_dbSchema"/>
+    <elementParameter field="TEXT" name="configuration.dataSet.dataStore.database" value="context.cnx_snowflake_database"/>
     <elementParameter field="CHECK" name="configuration.dataSet.dataStore.shareConnection" value="false" show="false"/>
     <elementParameter field="CLOSED_LIST" name="configuration.snowflakeOutputCommonConfig.tableAction" value="CREATE"/>
     <elementParameter field="CLOSED_LIST" name="configuration.snowflakeOutputCommonConfig.dataAction" value="INSERT"/>
+    <elementParameter field="COLUMN_LIST" name="configuration.snowflakeOutputCommonConfig.upsertKeyColumn" value="" show="false"/>
     <elementParameter field="CHECK" name="configuration.dieOnError" value="false"/>
     <elementParameter field="CHECK" name="configuration.dataSet.dataStore.autoCommit" value="true" show="false"/>
-    <elementParameter field="TEXT" name="configuration.dataSet.dataStore.jdbcParameters" value="&quot;&quot;"/>
-    <elementParameter field="TEXT" name="configuration.dataSet.dataStore.loginTimeout" value="15"/>
-    <elementParameter field="TEXT" name="configuration.dataSet.dataStore.role" value="&quot;&quot;"/>
-    <elementParameter field="TEXT" name="configuration.dataSet.dataStore.jdbcUrlSuffix" value="&quot;.snowflakecomputing.com&quot;"/>
+    <elementParameter field="TEXT" name="configuration.dataSet.dataStore.jdbcParameters" value="context.cnx_snowflake_jdbcParameters"/>
+    <elementParameter field="TEXT" name="configuration.dataSet.dataStore.loginTimeout" value="context.cnx_snowflake_loginTimeout"/>
+    <elementParameter field="TEXT" name="configuration.dataSet.dataStore.role" value="context.cnx_snowflake_role"/>
+    <elementParameter field="TEXT" name="configuration.dataSet.dataStore.jdbcUrlSuffix" value="context.cnx_snowflake_jdbcUrlSuffix"/>
     <elementParameter field="CHECK" name="configuration.snowflakeOutputCommonConfig.convertColumnsAndTableToUppercase" value="true"/>
     <elementParameter field="CHECK" name="configuration.snowflakeOutputCommonConfig.useSchemaKeysForUpsert" value="true" show="false"/>
     <elementParameter field="CHECK" name="configuration.snowflakeOutputCommonConfig.enforceDatabaseSchema" value="false"/>
@@ -225,11 +219,67 @@
       <column comment="" defaultValue="" key="false" length="255" name="code" nullable="false" pattern="" precision="-1" sourceType="" type="id_String" originalLength="-1" usefulColumn="true"/>
     </metadata>
   </node>
-  <subjob>
+  <node componentName="tLogRow" componentVersion="0.101" offsetLabelX="0" offsetLabelY="0" posX="400" posY="120">
     <elementParameter field="TEXT" name="UNIQUE_NAME" value="tLogRow_1" show="false"/>
-    <elementParameter field="COLOR" name="SUBJOB_TITLE_COLOR" value="0;93;185" show="false"/>
-    <elementParameter field="COLOR" name="SUBJOB_COLOR" value="0;93;185"/>
-  </subjob>
+    <elementParameter field="TEXT" name="COMPONENT_NAME" value="tLogRow" show="false"/>
+    <elementParameter field="TEXT" name="VERSION" value="0.101 (ALPHA)" show="false"/>
+    <elementParameter field="TEXT" name="FAMILY" value="Logs_Errors" show="false"/>
+    <elementParameter field="CHECK" name="STARTABLE" value="false" show="false"/>
+    <elementParameter field="CHECK" name="SUBTREE_START" value="false" show="false"/>
+    <elementParameter field="CHECK" name="END_OF_FLOW" value="true" show="false"/>
+    <elementParameter field="TEXT" name="HELP" value="org.talend.help.tLogRow" show="false"/>
+    <elementParameter field="DIRECTORY" name="IREPORT_PATH" value="" show="false"/>
+    <elementParameter field="DIRECTORY" name="JAVA_LIBRARY_PATH" value="C:\Talend_studio\Talend-Studio-20250226_1030-V8.0.1\configuration\lib\java" show="false"/>
+    <elementParameter field="RADIO" name="BASIC_MODE" value="true"/>
+    <elementParameter field="RADIO" name="TABLE_PRINT" value="false"/>
+    <elementParameter field="RADIO" name="VERTICAL" value="false"/>
+    <elementParameter field="RADIO" name="PRINT_UNIQUE" value="true" show="false"/>
+    <elementParameter field="RADIO" name="PRINT_LABEL" value="false" show="false"/>
+    <elementParameter field="RADIO" name="PRINT_UNIQUE_LABEL" value="false" show="false"/>
+    <elementParameter field="TEXT" name="FIELDSEPARATOR" value="&quot;|&quot;"/>
+    <elementParameter field="CHECK" name="PRINT_HEADER" value="false"/>
+    <elementParameter field="CHECK" name="PRINT_UNIQUE_NAME" value="false"/>
+    <elementParameter field="CHECK" name="PRINT_COLNAMES" value="false"/>
+    <elementParameter field="CHECK" name="USE_FIXED_LENGTH" value="false"/>
+    <elementParameter field="TABLE" name="LENGTHS" show="false">
+      <elementValue elementRef="SCHEMA_COLUMN" value="columnName" id="0"/>
+      <elementValue elementRef="LENGTH" value="10" id="1"/>
+      <elementValue elementRef="SCHEMA_COLUMN" value="rowNumber" id="2"/>
+      <elementValue elementRef="LENGTH" value="10" id="3"/>
+      <elementValue elementRef="SCHEMA_COLUMN" value="category" id="4"/>
+      <elementValue elementRef="LENGTH" value="10" id="5"/>
+      <elementValue elementRef="SCHEMA_COLUMN" value="character" id="6"/>
+      <elementValue elementRef="LENGTH" value="10" id="7"/>
+      <elementValue elementRef="SCHEMA_COLUMN" value="errorMessage" id="8"/>
+      <elementValue elementRef="LENGTH" value="10" id="9"/>
+      <elementValue elementRef="SCHEMA_COLUMN" value="byteOffset" id="10"/>
+      <elementValue elementRef="LENGTH" value="10" id="11"/>
+      <elementValue elementRef="SCHEMA_COLUMN" value="line" id="12"/>
+      <elementValue elementRef="LENGTH" value="10" id="13"/>
+      <elementValue elementRef="SCHEMA_COLUMN" value="sqlState" id="14"/>
+      <elementValue elementRef="LENGTH" value="10" id="15"/>
+      <elementValue elementRef="SCHEMA_COLUMN" value="code" id="16"/>
+      <elementValue elementRef="LENGTH" value="10" id="17"/>
+    </elementParameter>
+    <elementParameter field="CHECK" name="PRINT_CONTENT_WITH_LOG4J" value="true"/>
+    <elementParameter field="TEXT" name="SCHEMA_OPT_NUM" value="100" show="false"/>
+    <elementParameter field="TEXT" name="CONNECTION_FORMAT" value="row"/>
+    <metadata connector="FLOW" name="tLogRow_1">
+      <column comment="" defaultValue="" key="false" length="255" name="columnName" nullable="false" pattern="" precision="-1" sourceType="" type="id_String" originalLength="-1" usefulColumn="true"/>
+      <column comment="" defaultValue="" key="false" length="255" name="rowNumber" nullable="false" pattern="" precision="-1" sourceType="" type="id_String" originalLength="-1" usefulColumn="true"/>
+      <column comment="" defaultValue="" key="false" length="255" name="category" nullable="false" pattern="" precision="-1" sourceType="" type="id_String" originalLength="-1" usefulColumn="true"/>
+      <column comment="" defaultValue="" key="false" length="255" name="character" nullable="false" pattern="" precision="-1" sourceType="" type="id_String" originalLength="-1" usefulColumn="true"/>
+      <column comment="" defaultValue="" key="false" length="255" name="errorMessage" nullable="false" pattern="" precision="-1" sourceType="" type="id_String" originalLength="-1" usefulColumn="true"/>
+      <column comment="" defaultValue="" key="false" length="255" name="byteOffset" nullable="false" pattern="" precision="-1" sourceType="" type="id_String" originalLength="-1" usefulColumn="true"/>
+      <column comment="" defaultValue="" key="false" length="255" name="line" nullable="false" pattern="" precision="-1" sourceType="" type="id_String" originalLength="-1" usefulColumn="true"/>
+      <column comment="" defaultValue="" key="false" length="255" name="sqlState" nullable="false" pattern="" precision="-1" sourceType="" type="id_String" originalLength="-1" usefulColumn="true"/>
+      <column comment="" defaultValue="" key="false" length="255" name="code" nullable="false" pattern="" precision="-1" sourceType="" type="id_String" originalLength="-1" usefulColumn="true"/>
+    </metadata>
+  </node>
+  <connection connectorName="reject" label="row1" lineStyle="0" metaname="reject" offsetLabelX="0" offsetLabelY="0" source="tDBOutput_1" target="tLogRow_1">
+    <elementParameter field="CHECK" name="MONITOR_CONNECTION" value="false"/>
+    <elementParameter field="TEXT" name="UNIQUE_NAME" value="row1" show="false"/>
+  </connection>
   <subjob>
     <elementParameter field="TEXT" name="UNIQUE_NAME" value="tMap_1" show="false"/>
     <elementParameter field="COLOR" name="SUBJOB_TITLE_COLOR" value="0;93;185" show="false"/>

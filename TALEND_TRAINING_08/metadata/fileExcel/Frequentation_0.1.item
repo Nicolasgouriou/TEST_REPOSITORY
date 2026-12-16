@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xmi:XMI xmi:version="2.0" xmlns:xmi="http://www.omg.org/XMI" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:TalendMetadata="http://www.talend.org/metadata/connection/2010" xmlns:orgomg.cwm.resource.record="http:///orgomg/cwm/resource/record.ecore">
+  <TalendMetadata:FileExcelConnection xmi:id="_QmjzEPQZEfGVMp32bwdXMg" name="Frequentation" dataPackage="_QmjzEfQZEfGVMp32bwdXMg" Server="Localhost 127.0.0.1" FilePath="C:/Talend_studio/Talend-file/Input_file/PROJET/complementaires/frequentation_magasins.xlsx" Encoding="UTF-8" UseHeader="true" HeaderValue="1" FirstLineCaption="true" SheetName="Fréquentation" firstColumn="1" thousandSeparator="','" decimalSeparator="'.'" selectAllSheets="true" sheetList="Fréquentation:w&#xA;">
+    <sheetColumns>A</sheetColumns>
+    <sheetColumns>B</sheetColumns>
+    <sheetColumns>C</sheetColumns>
+  </TalendMetadata:FileExcelConnection>
+  <orgomg.cwm.resource.record:RecordFile xmi:id="_QmjzEfQZEfGVMp32bwdXMg" name="default" dataManager="_QmjzEPQZEfGVMp32bwdXMg">
+    <ownedElement xsi:type="TalendMetadata:MetadataTable" xmi:id="_QmjzEvQZEfGVMp32bwdXMg" id="_IN4Q4PQZEfGVMp32bwdXMg" label="metadata">
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_QmjzE_QZEfGVMp32bwdXMg" label="date" length="29" talendType="id_String" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_QmjzFPQZEfGVMp32bwdXMg" label="magasin_id" length="2" talendType="id_Integer" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_QmjzFfQZEfGVMp32bwdXMg" label="visiteurs" length="2" talendType="id_Integer" pattern="&quot;dd-MM-yyyy&quot;"/>
+    </ownedElement>
+  </orgomg.cwm.resource.record:RecordFile>
+</xmi:XMI>

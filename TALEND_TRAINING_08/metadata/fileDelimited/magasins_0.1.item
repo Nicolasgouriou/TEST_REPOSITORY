@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xmi:XMI xmi:version="2.0" xmlns:xmi="http://www.omg.org/XMI" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:TalendMetadata="http://www.talend.org/metadata/connection/2010" xmlns:orgomg.cwm.resource.record="http:///orgomg/cwm/resource/record.ecore">
+  <TalendMetadata:DelimitedFileConnection xmi:id="_8KZwkPQbEfGVMp32bwdXMg" name="magasins" dataPackage="_8KZwkfQbEfGVMp32bwdXMg" Server="Localhost 127.0.0.1" FilePath="C:/Talend_studio/Talend-file/Input_file/PROJET/referentiels/magasins.csv" Format="WINDOWS" Encoding="UTF-8" FieldSeparatorValue="&quot;;&quot;" RowSeparatorValue="&quot;\n&quot;" UseHeader="true" HeaderValue="1" FirstLineCaption="true" EscapeType="CSV" CsvOption="true"/>
+  <orgomg.cwm.resource.record:RecordFile xmi:id="_8KZwkfQbEfGVMp32bwdXMg" name="default" dataManager="_8KZwkPQbEfGVMp32bwdXMg">
+    <ownedElement xsi:type="TalendMetadata:MetadataTable" xmi:id="_8KZwkvQbEfGVMp32bwdXMg" id="_z_I_UPQbEfGVMp32bwdXMg" label="metadata">
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_8KZwk_QbEfGVMp32bwdXMg" label="magasin_id" length="2" talendType="id_Integer" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_8KZwlPQbEfGVMp32bwdXMg" label="nom" length="29" talendType="id_String" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_8KZwlfQbEfGVMp32bwdXMg" label="ville" length="20" talendType="id_String" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_8KZwlvQbEfGVMp32bwdXMg" label="region" length="14" talendType="id_String" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_8KZwl_QbEfGVMp32bwdXMg" label="surface_m2" length="4" talendType="id_Integer" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_8KZwmPQbEfGVMp32bwdXMg" label="date_ouverture" length="10" talendType="id_String" pattern="&quot;dd-MM-yyyy&quot;"/>
+    </ownedElement>
+  </orgomg.cwm.resource.record:RecordFile>
+</xmi:XMI>

@@ -1,0 +1,45 @@
+{
+  "itemId" : "_ijGOAPNREfGK8dQrFyWEkg",
+  "contextList" : [ {
+    "contextName" : "Default",
+    "repoId" : "_T5-2YOgKEfGqfIhajXW6Yg",
+    "parameterList" : [ {
+      "id" : "_efTGsefzEfGiX5Aaf51uAA",
+      "name" : "cnx_snowflake_account"
+    }, {
+      "id" : "_efTGsufzEfGiX5Aaf51uAA",
+      "name" : "cnx_snowflake_database"
+    }, {
+      "id" : "_goMF0ufzEfGiX5Aaf51uAA",
+      "name" : "cnx_snowflake_dbSchema"
+    }, {
+      "id" : "_efTGtOfzEfGiX5Aaf51uAA",
+      "name" : "cnx_snowflake_jdbcParameters"
+    }, {
+      "id" : "_efTGtefzEfGiX5Aaf51uAA",
+      "name" : "cnx_snowflake_userId"
+    }, {
+      "id" : "_efTGtufzEfGiX5Aaf51uAA",
+      "name" : "cnx_snowflake_warehouse"
+    }, {
+      "id" : "_efTGt-fzEfGiX5Aaf51uAA",
+      "name" : "cnx_snowflake_role"
+    }, {
+      "id" : "_efTGuOfzEfGiX5Aaf51uAA",
+      "name" : "cnx_snowflake_jdbcUrlSuffix"
+    }, {
+      "id" : "_efTGuefzEfGiX5Aaf51uAA",
+      "name" : "cnx_snowflake_loginTimeout"
+    }, {
+      "id" : "_efTGuufzEfGiX5Aaf51uAA",
+      "name" : "cnx_snowflake_password"
+    } ]
+  }, {
+    "contextName" : "Default",
+    "repoId" : "_PH7kAOgHEfGiX5Aaf51uAA",
+    "parameterList" : [ {
+      "id" : "_YJKBAOgUEfGiX5Aaf51uAA",
+      "name" : "directory_file"
+    } ]
+  } ]
+}

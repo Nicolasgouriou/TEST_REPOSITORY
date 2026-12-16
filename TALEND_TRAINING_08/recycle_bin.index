@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<recyclebin:RecycleBin xmlns:recyclebin="http://www.talend.org/recyclebin">
+  <deletedFolders>process/PROJET/BRONZE/Subjob/projet</deletedFolders>
+  <deletedFolders>process/PROJET/BRONZE/Subjob/projet/BRONZE</deletedFolders>
+  <deletedFolders>process/PROJET/BRONZE/Subjob/projet/BRONZE/Subjob</deletedFolders>
+  <deletedFolders>process/PROJET/BRONZE/projet</deletedFolders>
+  <deletedFolders>process/PROJET/BRONZE/projet/BRONZE</deletedFolders>
+  <deletedFolders>process/PROJET/BRONZE/projet/BRONZE/Subjob</deletedFolders>
+  <deletedItems id="_ZkujsOivEfGqfIhajXW6Yg" path="" type="JOBLET"/>
+  <deletedItems id="_hrMi8PPQEfG22P_3tmmnaQ" path="" type="METADATA_FILE_EXCEL"/>
+  <deletedItems id="_ijGOAPNREfGK8dQrFyWEkg" path="PROJET/BRONZE" type="PROCESS"/>
+  <deletedItems id="_scadEPPAEfG22P_3tmmnaQ" path="PROJET/BRONZE" type="PROCESS"/>
+  <deletedItems id="_sliWoPJ9EfGT778ww7jYQw" path="PROJET/BRONZE" type="PROCESS"/>
+  <deletedItems id="_mw-hkPJ-EfGT778ww7jYQw" path="PROJET/GOLD" type="PROCESS"/>
+  <deletedItems id="_5COEUPJ-EfGT778ww7jYQw" path="PROJET/SILVER" type="PROCESS"/>
+  <deletedItems id="_r8E1YPfMEfGGu46hcnTKng" path="PROJET/SILVER/Subjob" type="PROCESS"/>
+</recyclebin:RecycleBin>

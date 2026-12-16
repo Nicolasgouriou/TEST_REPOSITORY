@@ -1,0 +1,48 @@
+{
+  "itemId" : "_OYhbQOQgEfGTXo3R7RJa8A",
+  "contextList" : [ {
+    "contextName" : "Default",
+    "repoId" : "_R0-HIOgJEfGqfIhajXW6Yg",
+    "parameterList" : [ {
+      "id" : "_R1nnbegJEfGqfIhajXW6Yg",
+      "name" : "cnx_snowflake_userId"
+    }, {
+      "id" : "_R1nnbugJEfGqfIhajXW6Yg",
+      "name" : "cnx_snowflake_account"
+    }, {
+      "id" : "_R1nncOgJEfGqfIhajXW6Yg",
+      "name" : "cnx_snowflake_database"
+    }, {
+      "id" : "_R1nncegJEfGqfIhajXW6Yg",
+      "name" : "cnx_snowflake_dbSchema"
+    }, {
+      "id" : "_R1nnc-gJEfGqfIhajXW6Yg",
+      "name" : "cnx_snowflake_warehouse"
+    }, {
+      "id" : "_R1nndugJEfGqfIhajXW6Yg",
+      "name" : "cnx_snowflake_password"
+    } ]
+  }, {
+    "contextName" : "Dev",
+    "repoId" : "_R0-HIOgJEfGqfIhajXW6Yg",
+    "parameterList" : [ {
+      "id" : "_R1nnYegJEfGqfIhajXW6Yg",
+      "name" : "cnx_snowflake_userId"
+    }, {
+      "id" : "_R1nnYugJEfGqfIhajXW6Yg",
+      "name" : "cnx_snowflake_account"
+    }, {
+      "id" : "_R1nnZOgJEfGqfIhajXW6Yg",
+      "name" : "cnx_snowflake_database"
+    }, {
+      "id" : "_R1nnZegJEfGqfIhajXW6Yg",
+      "name" : "cnx_snowflake_dbSchema"
+    }, {
+      "id" : "_R1nnZ-gJEfGqfIhajXW6Yg",
+      "name" : "cnx_snowflake_warehouse"
+    }, {
+      "id" : "_R1nnaugJEfGqfIhajXW6Yg",
+      "name" : "cnx_snowflake_password"
+    } ]
+  } ]
+}
